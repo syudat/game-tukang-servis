@@ -11,7 +11,7 @@ enum class HasilBeli { SUKSES, SALDO_KURANG, SUDAH_PUNYA }
  */
 object StatusGame {
     private const val PREF = "game_tukang_servis"
-    private const val SALDO_AWAL = 50000
+    private const val SALDO_AWAL = 1000000
 
     private lateinit var pref: SharedPreferences
     private var siap = false

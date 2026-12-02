@@ -2,7 +2,7 @@ package com.game.kausar
 
 import android.content.Context
 
-/** Pemformat uang: tampilan (Rp 50.000) dan bacaan (50 ribu rupiah). */
+/** Pemformat uang: tampilan (Rp 1.000.000) dan bacaan (1 juta rupiah). */
 object Format {
     fun angka(n: Int): String {
         val teks = Math.abs(n).toString()

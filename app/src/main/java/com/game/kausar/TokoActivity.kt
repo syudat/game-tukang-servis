@@ -108,7 +108,7 @@ class TokoActivity : BaseActivity() {
         val harga = Katalog.hargaSaatIni(b)
         when (StatusGame.beli(b)) {
             HasilBeli.SUKSES -> {
-                SoundManager.playUang()
+                SoundManager.playKoin()
                 binding.pesan.text = getString(
                     R.string.pesan_beli_sukses, nama, Format.rupiah(this, harga), Format.rupiah(this, StatusGame.saldo)
                 )

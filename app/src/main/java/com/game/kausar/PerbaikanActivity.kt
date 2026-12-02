@@ -17,6 +17,8 @@ class PerbaikanActivity : BaseActivity() {
     private lateinit var binding: ActivityPerbaikanBinding
     private lateinit var mesin: MesinPerbaikan
     private val daftarItem = ArrayList<ItemLangkahBinding>()
+    /** Indeks langkah yang sedang tampil; -1 bila tidak ada tombol langkah. */
+    private var langkahTampil = -1
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -82,43 +84,54 @@ class PerbaikanActivity : BaseActivity() {
         binding.infoDiagnosis.text = teks
     }
 
-    /** Membuat ulang seluruh tombol langkah (dipakai saat daftar langkah berubah). */
+    /** Membuat ulang tombol langkah yang sedang dikerjakan; langkah selesai hilang, langkah berikut muncul. */
     private fun gambarLangkah() {
         binding.kontainerLangkah.removeAllViews()
         daftarItem.clear()
-        for (i in mesin.langkah.indices) {
-            val ib = ItemLangkahBinding.inflate(layoutInflater, binding.kontainerLangkah, false)
-            ib.tombolLangkah.setOnClickListener { klikLangkah(i) }
-            binding.kontainerLangkah.addView(ib.root)
-            daftarItem.add(ib)
-        }
-        segarkanLangkah()
+        langkahTampil = -1
+        val idx = mesin.job.langkah
+        if (mesin.job.selesai || idx < 0 || idx >= mesin.langkah.size) return
+        val ib = ItemLangkahBinding.inflate(layoutInflater, binding.kontainerLangkah, false)
+        ib.tombolLangkah.setOnClickListener { klikLangkah(idx) }
+        binding.kontainerLangkah.addView(ib.root)
+        daftarItem.add(ib)
+        langkahTampil = idx
+        perbaruiLangkah()
     }
 
-    /** Memperbarui teks dan status tombol langkah tanpa membuat ulang (fokus TalkBack tetap). */
+    /** Memperbarui tombol langkah tanpa membuat ulang bila langkahnya sama (fokus TalkBack tetap). */
     private fun segarkanLangkah() {
-        for (i in mesin.langkah.indices) {
-            val ib = daftarItem[i]
-            val l = mesin.langkah[i]
-            val s = mesin.status(i)
-            val halangan = if (s == 1) mesin.penghalang(i) else null
-            val statusTeks = when {
-                s == 2 -> getString(R.string.status_langkah_selesai)
-                s == 0 -> getString(R.string.status_langkah_belum)
-                halangan != null -> getString(R.string.status_langkah_blokir)
-                l.jenis == JenisLangkah.BAUT && mesin.job.ketuk > 0 ->
-                    getString(R.string.status_baut, mesin.job.ketuk, mesin.targetKetuk(l))
-                else -> getString(R.string.status_langkah_aktif)
-            }
-            ib.tombolLangkah.text = getString(R.string.format_langkah, i + 1, l.teks, statusTeks)
-            ib.tombolLangkah.contentDescription = getString(R.string.cd_format_langkah, i + 1, l.teks, statusTeks)
-            ib.tombolLangkah.isEnabled = (s == 1 && halangan == null)
-            if (halangan != null) {
-                ib.catatanLangkah.text = halangan
-                ib.catatanLangkah.visibility = View.VISIBLE
-            } else {
-                ib.catatanLangkah.visibility = View.GONE
-            }
+        if (langkahTampil != mesin.job.langkah) {
+            gambarLangkah()
+            return
+        }
+        perbaruiLangkah()
+    }
+
+    /** Memperbarui teks dan status tombol langkah yang sedang tampil. */
+    private fun perbaruiLangkah() {
+        if (daftarItem.isEmpty() || langkahTampil < 0) return
+        val i = langkahTampil
+        val ib = daftarItem[0]
+        val l = mesin.langkah[i]
+        val s = mesin.status(i)
+        val halangan = if (s == 1) mesin.penghalang(i) else null
+        val statusTeks = when {
+            s == 2 -> getString(R.string.status_langkah_selesai)
+            s == 0 -> getString(R.string.status_langkah_belum)
+            halangan != null -> getString(R.string.status_langkah_blokir)
+            l.jenis == JenisLangkah.BAUT && mesin.job.ketuk > 0 ->
+                getString(R.string.status_baut, mesin.job.ketuk, mesin.targetKetuk(l))
+            else -> getString(R.string.status_langkah_aktif)
+        }
+        ib.tombolLangkah.text = getString(R.string.format_langkah, l.teks, statusTeks)
+        ib.tombolLangkah.contentDescription = getString(R.string.cd_format_langkah, l.teks, statusTeks)
+        ib.tombolLangkah.isEnabled = (s == 1 && halangan == null)
+        if (halangan != null) {
+            ib.catatanLangkah.text = halangan
+            ib.catatanLangkah.visibility = View.VISIBLE
+        } else {
+            ib.catatanLangkah.visibility = View.GONE
         }
     }
 

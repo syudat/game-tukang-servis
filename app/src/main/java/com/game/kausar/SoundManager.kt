@@ -26,6 +26,7 @@ object SoundManager {
     private var idTv = 0
     private var idMesinCuci = 0
     private var idRiceCooker = 0
+    private var idKoin = 0
 
     fun init(context: Context) {
         if (pool != null) return
@@ -54,6 +55,7 @@ object SoundManager {
         idTv = p.load(app, R.raw.tv, 1)
         idMesinCuci = p.load(app, R.raw.mesin_cuci, 1)
         idRiceCooker = p.load(app, R.raw.rice_cooker, 1)
+        idKoin = p.load(app, R.raw.koin, 1)
     }
 
     private fun mainkan(id: Int) {
@@ -130,5 +132,10 @@ object SoundManager {
     /** Bunyi bip saat uji nyala rice cooker berhasil. */
     fun playRiceCooker() {
         mainkan(idRiceCooker)
+    }
+
+    /** Bunyi koin saat pembelian di toko berhasil. */
+    fun playKoin() {
+        mainkan(idKoin)
     }
 }

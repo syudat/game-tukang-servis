@@ -19,6 +19,7 @@ class CaraBermainActivity : BaseActivity() {
         jadikanJudul(binding.judulUang)
         jadikanJudul(binding.judulSimpan)
         jadikanJudul(binding.judulTips)
+        jadikanJudul(binding.judulKredit)
         pasangKembaliMenu(binding.tombolKembaliMenu)
     }
 }
