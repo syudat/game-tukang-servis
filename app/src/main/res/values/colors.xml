@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="latar">#FFFFFF</color>
+    <color name="putih">#FFFFFF</color>
+    <color name="teks_utama">#1A1A1A</color>
+    <color name="teks_kedua">#37474F</color>
+    <color name="aksen">#0D47A1</color>
+    <color name="aksen_gelap">#08306B</color>
+    <color name="sukses">#1B5E20</color>
+    <color name="gagal">#B71C1C</color>
+    <color name="kartu">#F1F4F9</color>
+    <color name="garis">#607D8B</color>
+    <color name="nonaktif_latar">#E0E0E0</color>
+    <color name="nonaktif_teks">#424242</color>
+    <color name="nonaktif_garis">#757575</color>
+</resources>

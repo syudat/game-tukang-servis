@@ -2,4 +2,453 @@
 <resources>
     <string name="app_name">game tukang servis</string>
     <color name="ikon_warna">#1976D2</color>
+    <string name="kategori_obeng">Obeng</string>
+    <string name="kategori_solder">Solder</string>
+    <string name="kategori_tang">Tang</string>
+    <string name="kategori_alat_ukur">Alat Ukur</string>
+    <string name="kategori_alat_kulkas">Alat Kulkas</string>
+    <string name="kategori_suku_cadang">Suku Cadang</string>
+    <string name="judul_menu">Game Tukang Servis</string>
+    <string name="kembali_menu">Kembali ke Menu Utama</string>
+    <string name="cd_kembali_menu">Tombol Kembali ke Menu Utama. Menutup layar ini dan membuka menu utama.</string>
+    <string name="kembali_daftar">Kembali ke Daftar Pekerjaan</string>
+    <string name="cd_kembali_daftar">Tombol Kembali ke Daftar Pekerjaan. Menutup layar perbaikan dan membuka daftar pekerjaan.</string>
+    <string name="tombol_batal">Batal</string>
+    <string name="format_rupiah">Rp %1$s</string>
+    <string name="format_rupiah_baca">%1$s rupiah</string>
+    <string name="baca_nol">nol</string>
+    <string name="baca_juta">%1$d juta</string>
+    <string name="baca_ribu">%1$d ribu</string>
+    <string name="baca_sisa">%1$d</string>
+    <string name="format_saldo">Saldo: %1$s</string>
+    <string name="cd_saldo">Saldo kamu %1$s</string>
+    <string name="pemisah_atau">" atau "</string>
+    <string name="awalan_berhasil">Berhasil.</string>
+    <string name="awalan_gagal">Gagal.</string>
+    <string name="format_nama_alat">%1$s merek %2$s</string>
+    <string name="kontainer_cd_daftar">Daftar vertikal</string>
+    <string name="judul_menu_utama_cd">Judul layar: Game Tukang Servis, menu utama</string>
+    <string name="menu_mulai">Mulai Servis</string>
+    <string name="cd_menu_mulai">Tombol Mulai Servis. Membuka daftar pekerjaan servis.</string>
+    <string name="menu_toko">Toko Peralatan</string>
+    <string name="cd_menu_toko">Tombol Toko Peralatan. Membuka toko untuk membeli alat dan suku cadang.</string>
+    <string name="menu_peralatan">Peralatan Saya</string>
+    <string name="cd_menu_peralatan">Tombol Peralatan Saya. Membuka daftar alat yang sudah kamu miliki.</string>
+    <string name="menu_cara">Cara Bermain</string>
+    <string name="cd_menu_cara">Tombol Cara Bermain. Membuka penjelasan cara bermain.</string>
+    <string name="menu_pengaturan">Pengaturan</string>
+    <string name="cd_menu_pengaturan">Tombol Pengaturan. Mengatur ukuran teks dan pilihan suara.</string>
+    <string name="menu_keluar">Keluar dari Permainan</string>
+    <string name="cd_menu_keluar">Tombol Keluar dari Permainan. Menutup aplikasi. Progres sudah tersimpan otomatis.</string>
+    <string name="format_ringkasan">Level %1$d. XP %2$d. Pekerjaan selesai %3$d dari %4$d.</string>
+    <string name="judul_daftar">Daftar Pekerjaan Servis</string>
+    <string name="info_daftar">Pilih satu pekerjaan untuk dikerjakan. Jenis alat, merek, dan kerusakan dipilih acak di setiap level.</string>
+    <string name="format_info_level">Level %1$d. Pekerjaan selesai %2$d dari %3$d.</string>
+    <string name="format_pekerjaan">Pekerjaan %1$d: %2$s\nKeluhan: %3$s\nUpah: %4$s\nStatus: %5$s</string>
+    <string name="cd_format_pekerjaan">Pekerjaan %1$d: %2$s. Keluhan: %3$s. Upah %4$s. Status: %5$s.</string>
+    <string name="status_belum_dikerjakan">Belum dikerjakan</string>
+    <string name="status_sedang">Sedang dikerjakan</string>
+    <string name="status_selesai">Selesai</string>
+    <string name="pesan_alat_kurang_ambil">Pekerjaan ini belum bisa diambil. Alat yang kurang: %1$s. Beli di Toko Peralatan.</string>
+    <string name="pesan_macet">Modal kamu tidak cukup untuk pekerjaan yang tersisa. Kamu boleh mengganti pekerjaan dengan pekerjaan ringan yang suku cadangnya ditanggung pelanggan.</string>
+    <string name="tombol_ganti">Ganti dengan Pekerjaan Ringan</string>
+    <string name="cd_tombol_ganti">Tombol Ganti dengan Pekerjaan Ringan. Pekerjaan ini diganti dengan perbaikan kipas sederhana.</string>
+    <string name="pesan_sudah_diganti">Berhasil. Pekerjaan nomor %1$d diganti dengan pekerjaan ringan.</string>
+    <string name="pesan_daftar_awal">Daftar pekerjaan siap. Ketuk satu pekerjaan untuk mulai.</string>
+    <string name="judul_perbaikan">Perbaikan: %1$s</string>
+    <string name="info_alat">Alat: %1$s\nKeluhan pelanggan: %2$s\nUpah jasa: %3$s</string>
+    <string name="cd_info_alat">Alat: %1$s. Keluhan pelanggan: %2$s. Upah jasa %3$s.</string>
+    <string name="catatan_berkarat">Catatan: baut penutup tampak berkarat.</string>
+    <string name="catatan_gratis">Catatan: suku cadang pekerjaan ini disediakan pelanggan.</string>
+    <string name="catatan_tagih">Biaya suku cadang yang benar akan diganti pelanggan saat pekerjaan selesai.</string>
+    <string name="info_diag_belum">Diagnosis: belum dilakukan.</string>
+    <string name="info_diag_pasti">Diagnosis: kerusakan pasti adalah %1$s.</string>
+    <string name="info_diag_dugaan">Diagnosis: dugaan kamu adalah %1$s. Belum tentu benar.</string>
+    <string name="info_langkah_judul">Langkah perbaikan</string>
+    <string name="format_langkah">Langkah %1$d: %2$s\nStatus: %3$s</string>
+    <string name="cd_format_langkah">Langkah %1$d. %2$s. Status: %3$s.</string>
+    <string name="status_langkah_belum">Belum dikerjakan</string>
+    <string name="status_langkah_aktif">Langkah sekarang, siap dikerjakan</string>
+    <string name="status_langkah_blokir">Langkah sekarang, belum bisa dikerjakan</string>
+    <string name="status_langkah_selesai">Selesai</string>
+    <string name="status_baut">Langkah sekarang, baut yang sudah dikerjakan %1$d dari %2$d</string>
+    <string name="tombol_ulang">Mulai Ulang Pekerjaan dari Awal</string>
+    <string name="cd_tombol_ulang">Tombol Mulai Ulang Pekerjaan dari Awal. Mengulang langkah dari pertama. Suku cadang yang sudah terpakai tidak kembali.</string>
+    <string name="pesan_ulang">Pekerjaan diulang dari langkah pertama.</string>
+    <string name="pesan_mulai">Pekerjaan dibuka. Kerjakan langkah dari atas ke bawah. Hanya langkah yang sedang aktif yang bisa diketuk.</string>
+    <string name="pesan_lanjut">Melanjutkan pekerjaan. Langkah sekarang: %1$s</string>
+    <string name="pesan_butuh_alat">Butuh %1$s untuk langkah ini. Beli di Toko Peralatan, kategori %2$s.</string>
+    <string name="pesan_belum_punya">Kamu belum punya %1$s. Beli di Toko Peralatan, kategori %2$s.</string>
+    <string name="pesan_saldo_kurang_bagian">Saldo tidak cukup untuk membeli %1$s. Butuh %2$s, saldo kamu %3$s. Kerjakan pekerjaan lain dulu, atau beli suku cadang saat saldo sudah cukup.</string>
+    <string name="pesan_baut_sebagian">Baut ke %1$d dari %2$d sudah dikerjakan.</string>
+    <string name="pesan_langkah_selesai">Langkah selesai: %1$s. Langkah berikutnya: %2$s.</string>
+    <string name="pesan_langkah_terakhir">Langkah selesai: %1$s.</string>
+    <string name="pesan_pakai_stok">Memakai %1$s dari persediaan kamu.</string>
+    <string name="pesan_beli_langsung">Membeli %1$s seharga %2$s dari saldo dan langsung memasangnya.</string>
+    <string name="pesan_bagian_gratis">Pelanggan menyediakan %1$s.</string>
+    <string name="hasil_berhasil">Uji nyala sukses, %1$s merek %2$s sudah normal kembali.\nUpah jasa: %3$s.\nPenggantian suku cadang: %4$s.\nPotongan karena kesalahan: %5$s.\nTotal diterima: %6$s.\nXP bertambah %7$d.</string>
+    <string name="hasil_naik_level">Selamat! Semua pekerjaan Level %1$d selesai. Kamu naik ke Level %2$d dan mendapat bonus %3$s.</string>
+    <string name="hasil_gagal_uji">Uji nyala menunjukkan %1$s masih rusak. Dugaan kerusakanmu salah. Kerusakan sebenarnya: %2$s. Suku cadang yang salah ganti terbuang dan tidak diganti pelanggan. Pekerjaan diulang dari awal, dan kali ini kerusakan sudah diketahui.</string>
+    <string name="hasil_diag_pasti">Hasil pengukuran Multimeter: kerusakan pasti adalah %1$s.</string>
+    <string name="hasil_diag_dugaan">Dugaan kamu: %1$s. Dugaan ini belum tentu benar.</string>
+    <string name="format_opsi_belum">%1$s (belum dimiliki)</string>
+    <string name="diag_multimeter">Ukur dengan Multimeter Digital (hasil pasti)</string>
+    <string name="diag_testpen">Periksa dengan Testpen (cukup tepat, kadang meleset)</string>
+    <string name="diag_tebak">Tebak tanpa alat ukur (sering salah)</string>
+    <string name="judul_pilih_diagnosis">Pilih cara memeriksa kerusakan</string>
+    <string name="l_diagnosis">Periksa komponen dan tentukan bagian yang rusak (ukur dengan alat atau tebak)</string>
+    <string name="l_diagnosis_ulang">Periksa ulang bagian yang sudah diketahui rusak: %1$s</string>
+    <string name="l_tandai_kabel">Foto dan beri tanda posisi kabel sebelum dilepas</string>
+    <string name="l_bersihkan">Bersihkan debu dan kotoran di sekitar komponen</string>
+    <string name="l_ukur_akhir">Ukur tegangan akhir dengan Multimeter sebelum menutup</string>
+    <string name="l_baut_berkarat">Lepas baut penutup %1$s yang berkarat (pilih alat yang tepat)</string>
+    <string name="l_ganti_bagian">Ganti %1$s yang rusak dengan yang baru (stok dipakai, atau biaya dipotong dari saldo)</string>
+    <string name="l_ganti_bagian_jumlah">Pasang %1$s baru sebanyak %2$d (stok dipakai, atau biaya dipotong dari saldo)</string>
+    <string name="l_lepas_kabel_bagian">Lepaskan kabel %1$s dengan tang</string>
+    <string name="l_solder_bagian">Solder sambungan %1$s yang baru</string>
+    <string name="l_lepas_dudukan">Lepas %1$s dari dudukannya dengan obeng</string>
+    <string name="l_pasang_dudukan">Pasang %1$s baru di dudukannya dengan obeng</string>
+    <string name="l_sambung_solder">Sambungkan kembali kabel %1$s dengan solder</string>
+    <string name="l_lepas_dudukan_kunci">Lepas %1$s dari dudukannya dengan kunci pas</string>
+    <string name="l_pasang_kembali_kunci">Pasang kembali %1$s dan kabelnya dengan kunci pas dan tang</string>
+    <string name="l_ukur_arus">Ukur arus %1$s dengan Tang Ampere untuk memastikan normal</string>
+    <string name="l_kabel_lepas">Lepas kabel yang putus dari terminalnya dengan tang</string>
+    <string name="l_kabel_potong">Potong dan kupas ujung kabel baru dengan tang</string>
+    <string name="l_kabel_potong_tebal">Potong kabel tebal dan kupas ujungnya dengan Tang Potong</string>
+    <string name="l_kabel_sambung">Sambungkan kabel baru ke terminal (pilih cara yang tepat)</string>
+    <string name="l_freon_manifold">Pasang Manifold Gauge ke pipa servis</string>
+    <string name="l_freon_baca">Baca tekanan freon dan cari titik bocor</string>
+    <string name="l_freon_tambal">Tambal titik bocor dengan Solder 60W</string>
+    <string name="l_freon_vakum">Keluarkan udara dan uap air dari pipa (pilih cara yang tepat)</string>
+    <string name="l_kecil_lepas">Lepas konektor %1$s dengan tang cucut</string>
+    <string name="l_kecil_pasang">Pasang konektor %1$s yang baru dengan tang cucut</string>
+    <string name="l_panas_lepas">Panaskan sambungan %1$s lama dengan Solder Uap lalu angkat</string>
+    <string name="l_panas_pasang">Pasang dan panaskan %1$s baru dengan Solder Uap</string>
+    <string name="l_modul_lepas_konektor">Lepas konektor kabel %1$s dengan tang cucut</string>
+    <string name="l_modul_lepas_baut">Lepas baut %1$s dengan obeng</string>
+    <string name="l_modul_pasang_baut">Pasang baut %1$s dengan obeng</string>
+    <string name="l_modul_pasang_konektor">Pasang kembali konektor kabel %1$s dengan tang cucut</string>
+    <string name="l_backlight_lepas_panel">Lepas panel layar TV dengan obeng</string>
+    <string name="l_backlight_lepas_led">Lepas strip LED lama dengan tang cucut</string>
+    <string name="l_backlight_solder">Solder kabel strip LED baru dengan Solder 60W</string>
+    <string name="l_backlight_pasang_panel">Pasang kembali panel layar TV dengan obeng</string>
+    <string name="opsi_ketok">Pakai Obeng Ketok</string>
+    <string name="opsi_obeng_biasa">Pakai Obeng Standar atau obeng biasa</string>
+    <string name="opsi_obeng_listrik">Pakai Obeng Listrik</string>
+    <string name="opsi_solder">Sambung dengan solder dan timah</string>
+    <string name="opsi_pilin">Pilin ujung kabel dengan tang saja tanpa solder</string>
+    <string name="opsi_vakum">Vakum dulu dengan Pompa Vakum, lalu isi freon</string>
+    <string name="opsi_tanpa_vakum">Langsung isi freon tanpa divakum</string>
+    <string name="alasan_obeng_slek">Baut berkarat macet. Obeng biasa membuat kepala baut slek dan makin sulit dibuka. Gunakan Obeng Ketok. Upah dipotong sedikit karena kesalahan ini.</string>
+    <string name="alasan_listrik_karat">Obeng listrik berputar terus dan merusak kepala baut yang berkarat. Gunakan Obeng Ketok. Upah dipotong sedikit karena kesalahan ini.</string>
+    <string name="alasan_pilin">Kabel yang hanya dipilin akan longgar dan bisa menimbulkan percikan api. Sambungan harus disolder. Upah dipotong sedikit karena kesalahan ini.</string>
+    <string name="alasan_tanpa_vakum">Udara dan uap air masih ada di dalam pipa, sehingga freon tidak dingin dan kompresor cepat rusak. Pipa harus divakum dulu. Upah dipotong sedikit karena kesalahan ini.</string>
+    <string name="judul_toko">Toko Peralatan</string>
+    <string name="info_toko">Pilih barang lalu ketuk tombol Beli. Barang mahal pun ditampilkan lengkap dengan penjelasan manfaatnya.</string>
+    <string name="pesan_toko_awal">Selamat datang di toko. Pilih barang lalu ketuk tombol Beli.</string>
+    <string name="format_harga">Harga: %1$s</string>
+    <string name="format_harga_meter">Harga: %1$s per meter</string>
+    <string name="status_belum_dimiliki">Status: belum dimiliki</string>
+    <string name="status_sudah_dimiliki">Status: sudah dimiliki</string>
+    <string name="format_stok">Persediaan kamu: %1$d</string>
+    <string name="saldo_tidak_cukup">Saldo tidak cukup</string>
+    <string name="tombol_beli">Beli</string>
+    <string name="tombol_sudah_dimiliki">Sudah Dimiliki</string>
+    <string name="cd_beli">Tombol Beli %1$s. Harga %2$s.</string>
+    <string name="cd_beli_nonaktif">Tombol Beli %1$s tidak bisa ditekan. %2$s.</string>
+    <string name="cd_sudah_dimiliki">Tombol Sudah Dimiliki untuk %1$s tidak bisa ditekan.</string>
+    <string name="pesan_beli_sukses">Berhasil membeli %1$s seharga %2$s. Saldo kamu sekarang %3$s.</string>
+    <string name="pesan_beli_gagal">Gagal membeli %1$s. Saldo tidak cukup.</string>
+    <string name="pesan_sudah_punya">Kamu sudah memiliki %1$s.</string>
+    <string name="judul_peralatan">Peralatan Saya</string>
+    <string name="format_ringkasan_alat">Kamu memiliki %1$d alat dan %2$d jenis suku cadang atau bahan.</string>
+    <string name="judul_alat_dimiliki">Alat yang dimiliki</string>
+    <string name="judul_stok">Suku cadang dan bahan</string>
+    <string name="stok_kosong">Belum ada suku cadang atau bahan. Belilah di Toko Peralatan, kategori Suku Cadang atau Alat Kulkas.</string>
+    <string name="status_bawaan">Status: alat bawaan</string>
+    <string name="status_dibeli">Status: dibeli</string>
+    <string name="format_kategori">Kategori: %1$s</string>
+    <string name="judul_pengaturan">Pengaturan</string>
+    <string name="judul_ukuran_teks">Ukuran teks</string>
+    <string name="info_ukuran_teks">Ukuran teks ini ditambahkan di atas pengaturan ukuran font sistem Android.</string>
+    <string name="ukuran_kecil">Kecil</string>
+    <string name="ukuran_sedang">Sedang</string>
+    <string name="ukuran_besar">Besar</string>
+    <string name="cd_ukuran_kecil">Ukuran teks Kecil</string>
+    <string name="cd_ukuran_sedang">Ukuran teks Sedang</string>
+    <string name="cd_ukuran_besar">Ukuran teks Besar</string>
+    <string name="judul_suara">Suara</string>
+    <string name="pilihan_suara">Bacakan status dengan suara</string>
+    <string name="cd_pilihan_suara">Pilihan Bacakan status dengan suara. Mati secara default.</string>
+    <string name="info_suara">Efek suara game sudah aktif: klik tombol, obeng, solder, lonceng berhasil, koin, fanfare naik level, dan bunyi alat saat uji nyala. Pilihan di atas untuk membacakan status dengan suara adalah pembaruan berikutnya.</string>
+    <string name="judul_kredit">Kredit suara</string>
+    <string name="info_kredit">Suara kipas: “Ceiling Fan Pull Click” oleh BudgetPixel AI, lisensi CC BY 4.0. https://budgetpixel.com/sfx/ceiling-fan-pull-click-567d3751 Suara AC: “Air Conditioner Hum” oleh BudgetPixel AI, lisensi CC BY 4.0. https://budgetpixel.com/sfx/air-conditioner-hum-0f2a14be</string>
+    <string name="pesan_ukuran_diubah">Ukuran teks diubah.</string>
+    <string name="judul_cara">Cara Bermain</string>
+    <string name="cara_judul_tujuan">Tujuan permainan</string>
+    <string name="cara_isi_tujuan">Kamu adalah tukang servis alat elektronik. Terima pekerjaan, perbaiki alat pelanggan langkah demi langkah, dan dapatkan upah. Gunakan uang untuk membeli alat yang lebih baik lalu naik level. Semua informasi berupa teks dan semua aksi cukup dengan mengetuk tombol. Tidak ada batas waktu.</string>
+    <string name="cara_judul_servis">Langkah servis</string>
+    <string name="cara_isi_servis">Buka Mulai Servis, lalu pilih satu pekerjaan. Setiap pekerjaan menampilkan jenis alat, merek, keluhan pelanggan, dan upah. Di layar perbaikan, kerjakan langkah dari atas ke bawah. Hanya langkah yang sedang aktif yang bisa diketuk. Langkah baut perlu beberapa ketukan. Langkah Periksa adalah diagnosis: Multimeter memberi hasil pasti, Testpen cukup tepat, dan menebak sering salah. Bila diagnosis salah, suku cadang yang salah ganti terbuang dan pekerjaan diulang. Bila alat untuk satu langkah belum dimiliki, tombol langkah itu tidak bisa ditekan dan ada pesan alat apa yang harus dibeli. Langkah terakhir adalah uji nyala. Bila semua langkah benar, upah masuk ke saldo.</string>
+    <string name="cara_judul_toko">Memakai toko</string>
+    <string name="cara_isi_toko">Buka Toko Peralatan. Barang dikelompokkan menjadi Obeng, Solder, Tang, Alat Ukur, Alat Kulkas, dan Suku Cadang. Tiap barang punya nama, harga, penjelasan manfaat, dan tombol Beli. Bila saldo kurang, muncul pesan Saldo tidak cukup. Alat dibeli sekali dan dimiliki selamanya. Suku cadang dan bahan seperti freon punya persediaan yang berkurang saat dipakai. Bila persediaan kosong saat penggantian, biayanya dipotong dari saldo. Harga suku cadang naik di level yang lebih tinggi.</string>
+    <string name="cara_judul_uang">Uang, XP, dan level</string>
+    <string name="cara_isi_uang">Saldo awal Rp 50.000. Upah masuk ke saldo saat pekerjaan selesai, dan pelanggan juga mengganti biaya suku cadang yang benar. Kesalahan memilih alat mengurangi upah. Setiap pekerjaan selesai memberi XP. Level 1 berisi 3 pekerjaan, Level 2 berisi 6, Level 3 berisi 9, dan seterusnya. Selesaikan semua pekerjaan untuk naik level dan mendapat bonus uang. Di level tinggi muncul alat baru seperti HP, TV, rice cooker, mesin cuci, dan AC, dengan langkah yang lebih banyak. Beberapa pekerjaan butuh alat khusus. Bila alat itu belum dimiliki, pekerjaan tidak bisa diambil dan game menyebutkan alat yang kurang. Bila modal habis dan semua pekerjaan terlalu mahal, kamu boleh menukar pekerjaan dengan pekerjaan ringan.</string>
+    <string name="cara_judul_simpan">Penyimpanan</string>
+    <string name="cara_isi_simpan">Progres tersimpan otomatis di HP: saldo, level, XP, alat yang dimiliki, dan pekerjaan yang selesai. Game bisa dimainkan tanpa internet.</string>
+    <string name="cara_judul_tips">Tips pembaca layar</string>
+    <string name="cara_isi_tips">Setiap layar punya judul yang bisa dilompati dengan navigasi judul TalkBack. Hasil setiap aksi dibacakan otomatis sebagai pesan. Tombol Kembali ke Menu Utama selalu ada di bagian bawah layar. Ukuran teks bisa diubah di menu Pengaturan.</string>
+    <string name="barang_obeng_standar_nama">Obeng Standar</string>
+    <string name="barang_obeng_standar_desk">Obeng bawaan untuk membuka dan memasang baut ukuran biasa pada kipas, kulkas, rice cooker, TV, mesin cuci, dan AC. Sudah dimiliki sejak awal.</string>
+    <string name="barang_obeng_presisi_nama">Obeng Presisi Set</string>
+    <string name="barang_obeng_presisi_desk">Satu set obeng kecil untuk baut mungil pada HP. Berguna karena baut HP tidak bisa dibuka dengan obeng biasa.</string>
+    <string name="barang_obeng_listrik_nama">Obeng Listrik</string>
+    <string name="barang_obeng_listrik_desk">Obeng bermotor yang membuka dan memasang baut dua kali lebih cepat: jumlah ketukan pada langkah baut menjadi separuhnya. Berguna karena TV, mesin cuci, dan AC punya banyak baut.</string>
+    <string name="barang_obeng_ketok_nama">Obeng Ketok</string>
+    <string name="barang_obeng_ketok_desk">Obeng yang bisa diketok untuk membuka baut macet atau berkarat. Wajib untuk pekerjaan dengan baut berkarat, karena obeng biasa justru merusak kepala baut.</string>
+    <string name="barang_obeng_magnetik_nama">Obeng Magnetik Set</string>
+    <string name="barang_obeng_magnetik_desk">Satu set obeng bermata magnet sehingga baut kecil menempel dan tidak hilang. Bisa dipakai untuk baut kecil HP sebagai pengganti obeng presisi.</string>
+    <string name="barang_solder_standar_nama">Solder Standar</string>
+    <string name="barang_solder_standar_desk">Solder bawaan untuk menyambung kabel dan kaki komponen sederhana. Sudah dimiliki sejak awal.</string>
+    <string name="barang_solder_60w_nama">Solder 60W</string>
+    <string name="barang_solder_60w_desk">Solder lebih panas dan bertenaga untuk sambungan tebal dan komponen besar. Dibutuhkan untuk menambal pipa freon dan menyolder strip LED TV.</string>
+    <string name="barang_solder_uap_nama">Solder Uap (Hot Air)</string>
+    <string name="barang_solder_uap_desk">Menghembuskan udara panas untuk mencopot dan memasang komponen HP tanpa merusak papan sirkuit. Wajib untuk mengganti layar dan port charger HP.</string>
+    <string name="barang_tang_bawaan_nama">Tang Bawaan</string>
+    <string name="barang_tang_bawaan_desk">Tang bawaan untuk menjepit, memelintir, dan melepas kabel. Sudah dimiliki sejak awal.</string>
+    <string name="barang_tang_potong_nama">Tang Potong</string>
+    <string name="barang_tang_potong_desk">Memotong kabel tebal dengan bersih. Dibutuhkan untuk kabel tebal pada mesin cuci dan AC.</string>
+    <string name="barang_tang_cucut_nama">Tang Cucut</string>
+    <string name="barang_tang_cucut_desk">Ujung ramping untuk melepas konektor kecil di tempat sempit, seperti pada HP, TV, dan modul elektronik.</string>
+    <string name="barang_tang_ampere_nama">Tang Ampere</string>
+    <string name="barang_tang_ampere_desk">Mengukur arus listrik tanpa memotong kabel. Berguna untuk memastikan kompresor dan dinamo besar bekerja normal setelah diganti.</string>
+    <string name="barang_testpen_nama">Testpen</string>
+    <string name="barang_testpen_desk">Obeng penguji untuk mengecek ada tidaknya tegangan. Membuat tebakan kerusakan lebih tepat daripada menebak tanpa alat, tetapi hasilnya tidak selalu benar.</string>
+    <string name="barang_multimeter_nama">Multimeter Digital</string>
+    <string name="barang_multimeter_desk">Mengukur tegangan, hambatan, dan kontinuitas. Wajib untuk diagnosis listrik: kerusakan terbaca pasti sehingga suku cadang tidak salah ganti. Juga dibutuhkan untuk pekerjaan di level tinggi.</string>
+    <string name="barang_kunci_pas_nama">Kunci Pas Set</string>
+    <string name="barang_kunci_pas_desk">Satu set kunci untuk melepas dan memasang kompresor dan dinamo besar. Tanpa kunci pas, kompresor tidak bisa dilepas dari dudukannya.</string>
+    <string name="barang_manifold_nama">Manifold Gauge</string>
+    <string name="barang_manifold_desk">Alat pengukur tekanan freon pada kulkas dan AC. Berguna untuk memastikan freon bocor atau tidak, dan mengisi dengan takaran yang tepat.</string>
+    <string name="barang_freon_r134a_nama">Tabung Freon R134a</string>
+    <string name="barang_freon_r134a_desk">Bahan habis pakai untuk mengisi ulang freon kulkas setelah kebocoran ditambal. Satu tabung dipakai untuk satu pekerjaan.</string>
+    <string name="barang_freon_r32_nama">Tabung Freon R32</string>
+    <string name="barang_freon_r32_desk">Bahan habis pakai untuk mengisi ulang freon AC setelah kebocoran ditambal. Satu tabung dipakai untuk satu pekerjaan.</string>
+    <string name="barang_pompa_vakum_nama">Pompa Vakum</string>
+    <string name="barang_pompa_vakum_desk">Menyedot udara dan uap air dari pipa sebelum diisi freon. Berguna karena tanpa vakum freon tidak dingin dan kompresor cepat rusak. Wajib untuk semua pekerjaan freon.</string>
+    <string name="barang_kapasitor_kipas_nama">Kapasitor Kipas</string>
+    <string name="barang_kapasitor_kipas_desk">Pengganti kapasitor yang membuat dinamo kipas bisa mulai berputar.</string>
+    <string name="barang_dinamo_kipas_nama">Dinamo Kipas</string>
+    <string name="barang_dinamo_kipas_desk">Motor penggerak baling-baling kipas. Dipakai bila dinamo lama terbakar.</string>
+    <string name="barang_kabel_nama">Kabel</string>
+    <string name="barang_kabel_desk">Kabel listrik untuk mengganti kabel yang putus atau terkelupas. Dijual per meter.</string>
+    <string name="barang_saklar_nama">Saklar</string>
+    <string name="barang_saklar_desk">Saklar pengganti untuk kipas dan rice cooker.</string>
+    <string name="barang_relay_kulkas_nama">Relay Start Kompresor</string>
+    <string name="barang_relay_kulkas_desk">Komponen kecil yang membantu kompresor kulkas mulai bekerja.</string>
+    <string name="barang_thermostat_kulkas_nama">Thermostat Kulkas</string>
+    <string name="barang_thermostat_kulkas_desk">Pengatur suhu kulkas. Dipakai bila kulkas tidak dingin atau terlalu dingin.</string>
+    <string name="barang_kompresor_kulkas_nama">Kompresor Kulkas</string>
+    <string name="barang_kompresor_kulkas_desk">Jantung kulkas yang memompa freon. Mahal, tetapi tidak ada cara lain bila kompresor mati.</string>
+    <string name="barang_thermostat_rc_nama">Thermostat Rice Cooker</string>
+    <string name="barang_thermostat_rc_desk">Pengatur panas rice cooker agar nasi tidak mentah atau gosong.</string>
+    <string name="barang_elemen_pemanas_nama">Elemen Pemanas Rice Cooker</string>
+    <string name="barang_elemen_pemanas_desk">Pemanas di dasar rice cooker. Dipakai bila panci tidak panas sama sekali.</string>
+    <string name="barang_modul_power_tv_nama">Modul Power Supply TV</string>
+    <string name="barang_modul_power_tv_desk">Papan catu daya TV. Dipakai bila TV mati total dan lampu standby berkedip.</string>
+    <string name="barang_backlight_tv_nama">Strip LED Backlight TV</string>
+    <string name="barang_backlight_tv_desk">Lampu latar layar TV. Dipakai bila suara ada tetapi layar gelap.</string>
+    <string name="barang_baterai_hp_nama">Baterai HP</string>
+    <string name="barang_baterai_hp_desk">Baterai pengganti untuk HP yang cepat habis atau mati sendiri.</string>
+    <string name="barang_layar_hp_nama">Layar HP</string>
+    <string name="barang_layar_hp_desk">Layar sentuh pengganti untuk HP yang retak atau tidak merespons.</string>
+    <string name="barang_port_hp_nama">Port Charger HP</string>
+    <string name="barang_port_hp_desk">Lubang charger pengganti untuk HP yang tidak bisa mengisi daya.</string>
+    <string name="barang_dinamo_mc_nama">Dinamo Mesin Cuci</string>
+    <string name="barang_dinamo_mc_desk">Motor penggerak tabung mesin cuci.</string>
+    <string name="barang_pompa_mc_nama">Pompa Air Mesin Cuci</string>
+    <string name="barang_pompa_mc_desk">Pompa pembuangan air mesin cuci.</string>
+    <string name="barang_timer_mc_nama">Timer Mesin Cuci</string>
+    <string name="barang_timer_mc_desk">Pengatur urutan fase cuci, bilas, dan peras pada mesin cuci.</string>
+    <string name="barang_kapasitor_ac_nama">Kapasitor AC</string>
+    <string name="barang_kapasitor_ac_desk">Kapasitor untuk menghidupkan kipas dan kompresor unit luar AC.</string>
+    <string name="barang_kompresor_ac_nama">Kompresor AC</string>
+    <string name="barang_kompresor_ac_desk">Kompresor unit luar AC. Suku cadang termahal di game ini.</string>
+    <string name="alat_kipas">Kipas Angin</string>
+    <string name="l_kipas_lepas_baut">Lepas baut penutup kipas</string>
+    <string name="l_kipas_buka">Lepas penutup depan dan baling-baling kipas</string>
+    <string name="l_kipas_pasang_tutup">Pasang kembali baling-baling dan penutup kipas</string>
+    <string name="l_kipas_pasang_baut">Pasang kembali baut penutup kipas</string>
+    <string name="l_kipas_uji">Uji nyala kipas pada semua kecepatan</string>
+    <string name="alat_kulkas">Kulkas</string>
+    <string name="l_kulkas_lepas_baut">Lepas baut penutup belakang kulkas</string>
+    <string name="l_kulkas_buka">Lepas penutup belakang kulkas</string>
+    <string name="l_kulkas_pasang_tutup">Pasang kembali penutup belakang kulkas</string>
+    <string name="l_kulkas_pasang_baut">Pasang kembali semua baut penutup kulkas</string>
+    <string name="l_kulkas_uji">Uji nyala kulkas dan tunggu sampai kompresor bekerja</string>
+    <string name="alat_rice_cooker">Rice Cooker</string>
+    <string name="l_rice_cooker_lepas_baut">Lepas baut penutup bawah rice cooker</string>
+    <string name="l_rice_cooker_buka">Buka penutup bawah dan angkat panci dalam rice cooker</string>
+    <string name="l_rice_cooker_pasang_tutup">Pasang kembali penutup bawah rice cooker</string>
+    <string name="l_rice_cooker_pasang_baut">Pasang kembali baut penutup bawah rice cooker</string>
+    <string name="l_rice_cooker_uji">Uji memasak nasi dengan rice cooker</string>
+    <string name="alat_tv">TV</string>
+    <string name="l_tv_lepas_baut">Lepas baut penutup belakang TV</string>
+    <string name="l_tv_buka">Lepas penutup belakang TV</string>
+    <string name="l_tv_pasang_tutup">Pasang kembali penutup belakang TV</string>
+    <string name="l_tv_pasang_baut">Pasang kembali semua baut penutup TV</string>
+    <string name="l_tv_uji">Uji nyala TV dan periksa gambar serta suara</string>
+    <string name="alat_hp">HP</string>
+    <string name="l_hp_lepas_baut">Lepas baut kecil penutup HP</string>
+    <string name="l_hp_buka">Buka penutup belakang HP</string>
+    <string name="l_hp_pasang_tutup">Pasang kembali penutup belakang HP</string>
+    <string name="l_hp_pasang_baut">Pasang kembali baut kecil penutup HP</string>
+    <string name="l_hp_uji">Uji nyala HP dan pengisian daya</string>
+    <string name="alat_mesin_cuci">Mesin Cuci</string>
+    <string name="l_mesin_cuci_lepas_baut">Lepas baut panel belakang mesin cuci</string>
+    <string name="l_mesin_cuci_buka">Lepas panel belakang mesin cuci</string>
+    <string name="l_mesin_cuci_pasang_tutup">Pasang kembali panel belakang mesin cuci</string>
+    <string name="l_mesin_cuci_pasang_baut">Pasang kembali semua baut panel mesin cuci</string>
+    <string name="l_mesin_cuci_uji">Uji putar mesin cuci satu siklus</string>
+    <string name="alat_ac">AC</string>
+    <string name="l_ac_lepas_baut">Lepas baut penutup unit luar AC</string>
+    <string name="l_ac_buka">Lepas penutup unit luar AC</string>
+    <string name="l_ac_pasang_tutup">Pasang kembali penutup unit luar AC</string>
+    <string name="l_ac_pasang_baut">Pasang kembali semua baut penutup AC</string>
+    <string name="l_ac_uji">Uji nyalakan AC dan rasakan udara dingin</string>
+    <string name="rusak_kipas_kapasitor_nama">Kapasitor kipas mati</string>
+    <string name="rusak_kipas_kapasitor_gejala">Kipas berdengung tetapi baling-baling tidak berputar atau berputar sangat pelan.</string>
+    <string name="rusak_kipas_dinamo_nama">Dinamo kipas rusak</string>
+    <string name="rusak_kipas_dinamo_gejala">Kipas tidak berputar sama sekali dan tercium bau hangus dari badan kipas.</string>
+    <string name="rusak_kipas_kabel_nama">Kabel kipas putus</string>
+    <string name="rusak_kipas_kabel_gejala">Kipas mati total dan kabel colokan terasa panas atau terkelupas.</string>
+    <string name="rusak_kipas_saklar_nama">Saklar kipas rusak</string>
+    <string name="rusak_kipas_saklar_gejala">Kipas hanya menyala kalau tombol kecepatan ditekan berkali-kali.</string>
+    <string name="rusak_kulkas_kabel_nama">Kabel kompresor kulkas putus</string>
+    <string name="rusak_kulkas_kabel_gejala">Kulkas mati total: lampu dalam tidak menyala dan tidak terdengar suara kompresor.</string>
+    <string name="rusak_kulkas_relay_nama">Relay start kompresor kulkas rusak</string>
+    <string name="rusak_kulkas_relay_gejala">Kulkas berdengung lalu mati sendiri berulang kali, kompresor tidak mau jalan.</string>
+    <string name="rusak_kulkas_thermostat_nama">Thermostat kulkas rusak</string>
+    <string name="rusak_kulkas_thermostat_gejala">Kulkas menyala tetapi tidak dingin, atau terlalu dingin sampai makanan membeku.</string>
+    <string name="rusak_kulkas_freon_nama">Freon kulkas bocor</string>
+    <string name="rusak_kulkas_freon_gejala">Kompresor terus menyala tetapi kulkas tidak dingin dan pipa tidak berembun.</string>
+    <string name="rusak_kulkas_kompresor_nama">Kompresor kulkas rusak</string>
+    <string name="rusak_kulkas_kompresor_gejala">Kulkas tidak dingin sama sekali dan kompresor tidak mengeluarkan suara.</string>
+    <string name="rusak_rc_kabel_nama">Kabel rice cooker putus</string>
+    <string name="rusak_rc_kabel_gejala">Rice cooker mati total dan lampu indikator tidak menyala.</string>
+    <string name="rusak_rc_saklar_nama">Saklar masak rice cooker rusak</string>
+    <string name="rusak_rc_saklar_gejala">Tombol masak tidak mau menekan atau langsung naik kembali.</string>
+    <string name="rusak_rc_thermostat_nama">Thermostat rice cooker rusak</string>
+    <string name="rusak_rc_thermostat_gejala">Nasi tidak matang atau gosong karena pemanas tidak mau mati.</string>
+    <string name="rusak_rc_elemen_nama">Elemen pemanas rice cooker rusak</string>
+    <string name="rusak_rc_elemen_gejala">Rice cooker menyala tetapi panci tidak panas sama sekali.</string>
+    <string name="rusak_tv_kabel_nama">Kabel daya TV putus</string>
+    <string name="rusak_tv_kabel_gejala">TV tidak menyala dan lampu standby mati.</string>
+    <string name="rusak_tv_power_nama">Modul power supply TV rusak</string>
+    <string name="rusak_tv_power_gejala">TV mati total, lampu standby berkedip dan terdengar bunyi tik-tik dari dalam.</string>
+    <string name="rusak_tv_backlight_nama">Backlight TV rusak</string>
+    <string name="rusak_tv_backlight_gejala">Suara TV terdengar tetapi layar gelap atau sangat redup.</string>
+    <string name="rusak_hp_baterai_nama">Baterai HP drop</string>
+    <string name="rusak_hp_baterai_gejala">Baterai cepat habis dan HP mati sendiri meski persentase baterai masih tinggi.</string>
+    <string name="rusak_hp_layar_nama">Layar HP pecah</string>
+    <string name="rusak_hp_layar_gejala">Layar retak dan sentuhan tidak berfungsi di sebagian area.</string>
+    <string name="rusak_hp_port_nama">Port charger HP rusak</string>
+    <string name="rusak_hp_port_gejala">HP tidak mengisi daya meskipun kabel dan charger sudah diganti.</string>
+    <string name="rusak_mc_kabel_nama">Kabel mesin cuci putus</string>
+    <string name="rusak_mc_kabel_gejala">Mesin cuci mati total dan lampu indikator tidak menyala.</string>
+    <string name="rusak_mc_timer_nama">Timer mesin cuci rusak</string>
+    <string name="rusak_mc_timer_gejala">Mesin cuci tidak berpindah dari fase cuci ke fase bilas.</string>
+    <string name="rusak_mc_pompa_nama">Pompa air mesin cuci rusak</string>
+    <string name="rusak_mc_pompa_gejala">Air tidak keluar saat pembuangan dan cucian tetap basah kuyup.</string>
+    <string name="rusak_mc_dinamo_nama">Dinamo mesin cuci rusak</string>
+    <string name="rusak_mc_dinamo_gejala">Tabung tidak berputar dan terdengar dengung keras dari bagian bawah.</string>
+    <string name="rusak_ac_kapasitor_nama">Kapasitor AC mati</string>
+    <string name="rusak_ac_kapasitor_gejala">Unit luar berdengung tetapi kipas dan kompresor tidak berputar.</string>
+    <string name="rusak_ac_freon_nama">Freon AC bocor</string>
+    <string name="rusak_ac_freon_gejala">AC menyala tetapi udaranya hanya sejuk dan pipa tidak berembun.</string>
+    <string name="rusak_ac_kompresor_nama">Kompresor AC rusak</string>
+    <string name="rusak_ac_kompresor_gejala">AC tidak dingin sama sekali dan kompresor tidak bersuara.</string>
+    <string-array name="merek_kipas">
+        <item>Miyako</item>
+        <item>Cosmos</item>
+        <item>Maspion</item>
+        <item>Panasonic</item>
+        <item>Sekai</item>
+    </string-array>
+    <string-array name="varian_kipas">
+        <item>Kipas Angin Meja Kecil</item>
+        <item>Kipas Angin Berdiri</item>
+        <item>Kipas Angin Dinding</item>
+    </string-array>
+    <string-array name="merek_kulkas">
+        <item>Sharp</item>
+        <item>Samsung</item>
+        <item>LG</item>
+        <item>Polytron</item>
+        <item>Aqua</item>
+    </string-array>
+    <string-array name="varian_kulkas">
+        <item>Kulkas Kecil 1 Pintu</item>
+        <item>Kulkas 2 Pintu</item>
+        <item>Kulkas 2 Pintu Besar</item>
+    </string-array>
+    <string-array name="merek_rice_cooker">
+        <item>Miyako</item>
+        <item>Cosmos</item>
+        <item>Maspion</item>
+        <item>Philips</item>
+        <item>Sharp</item>
+    </string-array>
+    <string-array name="varian_rice_cooker">
+        <item>Rice Cooker Mini</item>
+        <item>Rice Cooker Sedang</item>
+        <item>Rice Cooker Besar</item>
+    </string-array>
+    <string-array name="merek_tv">
+        <item>Polytron</item>
+        <item>Sharp</item>
+        <item>LG</item>
+        <item>Samsung</item>
+        <item>Panasonic</item>
+    </string-array>
+    <string-array name="varian_tv">
+        <item>TV LED 24 Inci</item>
+        <item>TV LED 32 Inci</item>
+        <item>TV LED 43 Inci</item>
+    </string-array>
+    <string-array name="merek_hp">
+        <item>Samsung</item>
+        <item>Xiaomi</item>
+        <item>Oppo</item>
+        <item>Vivo</item>
+        <item>Realme</item>
+    </string-array>
+    <string-array name="varian_hp">
+        <item>HP Layar Kecil</item>
+        <item>HP Layar Sedang</item>
+        <item>HP Layar Besar</item>
+    </string-array>
+    <string-array name="merek_mesin_cuci">
+        <item>Sharp</item>
+        <item>Samsung</item>
+        <item>LG</item>
+        <item>Polytron</item>
+        <item>Aqua</item>
+    </string-array>
+    <string-array name="varian_mesin_cuci">
+        <item>Mesin Cuci 1 Tabung</item>
+        <item>Mesin Cuci 2 Tabung</item>
+        <item>Mesin Cuci Bukaan Depan</item>
+    </string-array>
+    <string-array name="merek_ac">
+        <item>Daikin</item>
+        <item>Panasonic</item>
+        <item>LG</item>
+        <item>Sharp</item>
+        <item>Polytron</item>
+    </string-array>
+    <string-array name="varian_ac">
+        <item>AC Split Setengah PK</item>
+        <item>AC Split 1 PK</item>
+        <item>AC Split 1,5 PK</item>
+    </string-array>
 </resources>
