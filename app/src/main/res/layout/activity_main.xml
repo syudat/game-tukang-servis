@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/latar"
+    android:orientation="vertical">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+        <TextView
+            android:id="@+id/judul"
+            style="@style/TeksJudul"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="0dp"
+            android:text="@string/judul_menu"
+            android:contentDescription="@string/judul_menu_utama_cd" />
+        <TextView
+            android:id="@+id/saldo"
+            style="@style/TeksSubjudul"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            
+             />
+        <TextView
+            android:id="@+id/ringkasan"
+            style="@style/Kartu"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            
+             />
+        <Button
+            android:id="@+id/tombol_mulai"
+            style="@style/TombolUtama"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="@string/menu_mulai"
+            android:contentDescription="@string/cd_menu_mulai" />
+        <Button
+            android:id="@+id/tombol_toko"
+            style="@style/TombolUtama"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="@string/menu_toko"
+            android:contentDescription="@string/cd_menu_toko" />
+        <Button
+            android:id="@+id/tombol_peralatan"
+            style="@style/TombolUtama"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="@string/menu_peralatan"
+            android:contentDescription="@string/cd_menu_peralatan" />
+        <Button
+            android:id="@+id/tombol_cara"
+            style="@style/TombolUtama"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="@string/menu_cara"
+            android:contentDescription="@string/cd_menu_cara" />
+        <Button
+            android:id="@+id/tombol_pengaturan"
+            style="@style/TombolUtama"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="@string/menu_pengaturan"
+            android:contentDescription="@string/cd_menu_pengaturan" />
+
+        </LinearLayout>
+    </ScrollView>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/garis"
+        android:importantForAccessibility="no" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <Button
+            android:id="@+id/tombol_keluar"
+            style="@style/TombolSekunder"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="0dp"
+            android:text="@string/menu_keluar"
+            android:contentDescription="@string/cd_menu_keluar" />
+
+    </LinearLayout>
+</LinearLayout>

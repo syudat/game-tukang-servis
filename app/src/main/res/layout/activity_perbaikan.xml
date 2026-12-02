@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/latar"
+    android:orientation="vertical">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+        <TextView
+            android:id="@+id/judul"
+            style="@style/TeksJudul"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="0dp"
+            
+             />
+        <TextView
+            android:id="@+id/info_pekerjaan"
+            style="@style/Kartu"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            
+             />
+        <TextView
+            android:id="@+id/info_saldo"
+            style="@style/TeksSubjudul"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            
+             />
+        <TextView
+            android:id="@+id/info_diagnosis"
+            style="@style/Kartu"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            
+             />
+        <TextView
+            android:id="@+id/pesan"
+            style="@style/Kartu"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            
+            android:accessibilityLiveRegion="polite" />
+        <TextView
+            android:id="@+id/judul_langkah"
+            style="@style/TeksSubjudul"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="@string/info_langkah_judul"
+             />
+        <LinearLayout
+            android:id="@+id/kontainer_langkah"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:orientation="vertical" />
+        <Button
+            android:id="@+id/tombol_ulang"
+            style="@style/TombolSekunder"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="@string/tombol_ulang"
+            android:contentDescription="@string/cd_tombol_ulang" />
+        <Button
+            android:id="@+id/tombol_daftar"
+            style="@style/TombolSekunder"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="@string/kembali_daftar"
+            android:contentDescription="@string/cd_kembali_daftar" />
+
+        </LinearLayout>
+    </ScrollView>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/garis"
+        android:importantForAccessibility="no" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <Button
+            android:id="@+id/tombol_kembali_menu"
+            style="@style/TombolSekunder"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="0dp"
+            android:text="@string/kembali_menu"
+            android:contentDescription="@string/cd_kembali_menu" />
+
+    </LinearLayout>
+</LinearLayout>

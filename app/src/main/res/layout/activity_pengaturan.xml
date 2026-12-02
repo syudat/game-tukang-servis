@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/latar"
+    android:orientation="vertical">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+        <TextView
+            android:id="@+id/judul"
+            style="@style/TeksJudul"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="0dp"
+            android:text="@string/judul_pengaturan"
+             />
+        <TextView
+            android:id="@+id/judul_ukuran"
+            style="@style/TeksSubjudul"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="@string/judul_ukuran_teks"
+             />
+        <TextView
+            android:id="@+id/info_ukuran"
+            style="@style/TeksIsi"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="@string/info_ukuran_teks"
+             />
+        <RadioGroup
+            android:id="@+id/grup_ukuran"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:orientation="vertical">
+
+            <RadioButton
+                android:id="@+id/radio_kecil"
+                style="@style/PilihanForm"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/ukuran_kecil"
+                android:contentDescription="@string/cd_ukuran_kecil" />
+
+            <RadioButton
+                android:id="@+id/radio_sedang"
+                style="@style/PilihanForm"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/ukuran_sedang"
+                android:contentDescription="@string/cd_ukuran_sedang" />
+
+            <RadioButton
+                android:id="@+id/radio_besar"
+                style="@style/PilihanForm"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/ukuran_besar"
+                android:contentDescription="@string/cd_ukuran_besar" />
+        </RadioGroup>
+
+        <TextView
+            android:id="@+id/judul_suara"
+            style="@style/TeksSubjudul"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="@string/judul_suara"
+             />
+        <CheckBox
+            android:id="@+id/cek_suara"
+            style="@style/PilihanForm"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/pilihan_suara"
+            android:contentDescription="@string/cd_pilihan_suara" />
+
+        <TextView
+            android:id="@+id/info_suara"
+            style="@style/TeksIsi"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="@string/info_suara"
+             />
+
+        <TextView
+            android:id="@+id/judul_kredit"
+            style="@style/TeksSubjudul"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="@string/judul_kredit"
+             />
+        <TextView
+            android:id="@+id/info_kredit"
+            style="@style/TeksIsi"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="@string/info_kredit"
+             />
+
+        </LinearLayout>
+    </ScrollView>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/garis"
+        android:importantForAccessibility="no" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <Button
+            android:id="@+id/tombol_kembali_menu"
+            style="@style/TombolSekunder"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="0dp"
+            android:text="@string/kembali_menu"
+            android:contentDescription="@string/cd_kembali_menu" />
+
+    </LinearLayout>
+</LinearLayout>
