@@ -1127,7 +1127,7 @@ jobs:
             APK_PATH=$(find . -path "*/build/outputs/apk/*" -name "*.apk" | sort | head -n 1)
           fi
           test -n "$APK_PATH" || { echo "Berkas APK tidak ditemukan!"; exit 1; }
-          cp "$APK_PATH" "game-tukang-servis-v${{ github.run_number }}.apk"
+          cp "$APK_PATH" "game-tukang-servis-v1.0.apk"
 
       # Artefak hanya cadangan sementara (1 hari) dan tidak boleh menggagalkan build bila kuota
       # penyimpanan artefak GitHub penuh; APK tetap terbit ke GitHub Release di langkah berikutnya.
@@ -1135,15 +1135,15 @@ jobs:
         continue-on-error: true
         uses: actions/upload-artifact@v4
         with:
-          name: APK-game-tukang-servis-${{ github.run_number }}
-          path: "game-tukang-servis-v${{ github.run_number }}.apk"
+          name: APK-game-tukang-servis-v1.0
+          path: "game-tukang-servis-v1.0.apk"
           retention-days: 1
 
       - name: Terbitkan ke GitHub Release
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: v${{ github.run_number }}
-          name: Versi v${{ github.run_number }}
+          tag_name: v1.0
+          name: Versi v1.0
           generate_release_notes: false
-          files: "game-tukang-servis-v${{ github.run_number }}.apk"
+          files: "game-tukang-servis-v1.0.apk"
 
