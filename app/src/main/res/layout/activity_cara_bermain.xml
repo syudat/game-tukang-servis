@@ -121,6 +121,22 @@
             android:layout_marginTop="6dp"
             android:text="@string/cara_isi_tips"
              />
+        <TextView
+            android:id="@+id/judul_kredit"
+            style="@style/TeksSubjudul"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="@string/cara_judul_kredit"
+             />
+        <TextView
+            android:id="@+id/isi_kredit"
+            style="@style/TeksIsi"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="@string/cara_isi_kredit"
+             />
 
         </LinearLayout>
     </ScrollView>
