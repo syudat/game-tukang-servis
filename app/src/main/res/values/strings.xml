@@ -65,8 +65,8 @@
     <string name="info_diag_pasti">Diagnosis: kerusakan pasti adalah %1$s.</string>
     <string name="info_diag_dugaan">Diagnosis: dugaan kamu adalah %1$s. Belum tentu benar.</string>
     <string name="info_langkah_judul">Langkah perbaikan</string>
-    <string name="format_langkah">Langkah %1$d: %2$s\nStatus: %3$s</string>
-    <string name="cd_format_langkah">Langkah %1$d. %2$s. Status: %3$s.</string>
+    <string name="format_langkah">%1$s\nStatus: %2$s</string>
+    <string name="cd_format_langkah">%1$s. Status: %2$s.</string>
     <string name="status_langkah_belum">Belum dikerjakan</string>
     <string name="status_langkah_aktif">Langkah sekarang, siap dikerjakan</string>
     <string name="status_langkah_blokir">Langkah sekarang, belum bisa dikerjakan</string>
@@ -192,11 +192,13 @@
     <string name="cara_judul_toko">Memakai toko</string>
     <string name="cara_isi_toko">Buka Toko Peralatan. Barang dikelompokkan menjadi Obeng, Solder, Tang, Alat Ukur, Alat Kulkas, dan Suku Cadang. Tiap barang punya nama, harga, penjelasan manfaat, dan tombol Beli. Bila saldo kurang, muncul pesan Saldo tidak cukup. Alat dibeli sekali dan dimiliki selamanya. Suku cadang dan bahan seperti freon punya persediaan yang berkurang saat dipakai. Bila persediaan kosong saat penggantian, biayanya dipotong dari saldo. Harga suku cadang naik di level yang lebih tinggi.</string>
     <string name="cara_judul_uang">Uang, XP, dan level</string>
-    <string name="cara_isi_uang">Saldo awal Rp 50.000. Upah masuk ke saldo saat pekerjaan selesai, dan pelanggan juga mengganti biaya suku cadang yang benar. Kesalahan memilih alat mengurangi upah. Setiap pekerjaan selesai memberi XP. Level 1 berisi 3 pekerjaan, Level 2 berisi 6, Level 3 berisi 9, dan seterusnya. Selesaikan semua pekerjaan untuk naik level dan mendapat bonus uang. Di level tinggi muncul alat baru seperti HP, TV, rice cooker, mesin cuci, dan AC, dengan langkah yang lebih banyak. Beberapa pekerjaan butuh alat khusus. Bila alat itu belum dimiliki, pekerjaan tidak bisa diambil dan game menyebutkan alat yang kurang. Bila modal habis dan semua pekerjaan terlalu mahal, kamu boleh menukar pekerjaan dengan pekerjaan ringan.</string>
+    <string name="cara_isi_uang">Saldo awal Rp 1.000.000. Upah masuk ke saldo saat pekerjaan selesai, dan pelanggan juga mengganti biaya suku cadang yang benar. Kesalahan memilih alat mengurangi upah. Setiap pekerjaan selesai memberi XP. Level 1 berisi 3 pekerjaan, Level 2 berisi 6, Level 3 berisi 9, dan seterusnya. Selesaikan semua pekerjaan untuk naik level dan mendapat bonus uang. Di level tinggi muncul alat baru seperti HP, TV, rice cooker, mesin cuci, dan AC, dengan langkah yang lebih banyak. Beberapa pekerjaan butuh alat khusus. Bila alat itu belum dimiliki, pekerjaan tidak bisa diambil dan game menyebutkan alat yang kurang. Bila modal habis dan semua pekerjaan terlalu mahal, kamu boleh menukar pekerjaan dengan pekerjaan ringan.</string>
     <string name="cara_judul_simpan">Penyimpanan</string>
     <string name="cara_isi_simpan">Progres tersimpan otomatis di HP: saldo, level, XP, alat yang dimiliki, dan pekerjaan yang selesai. Game bisa dimainkan tanpa internet.</string>
     <string name="cara_judul_tips">Tips pembaca layar</string>
     <string name="cara_isi_tips">Setiap layar punya judul yang bisa dilompati dengan navigasi judul TalkBack. Hasil setiap aksi dibacakan otomatis sebagai pesan. Tombol Kembali ke Menu Utama selalu ada di bagian bawah layar. Ukuran teks bisa diubah di menu Pengaturan.</string>
+    <string name="cara_judul_kredit">Kredit suara</string>
+    <string name="cara_isi_kredit">Bunyi koin saat membeli di toko: "Coin - Stack Clink" oleh vinish.dev (vinish.dev/free-sound-effects), lisensi CC BY 4.0.</string>
     <string name="barang_obeng_standar_nama">Obeng Standar</string>
     <string name="barang_obeng_standar_desk">Obeng bawaan untuk membuka dan memasang baut ukuran biasa pada kipas, kulkas, rice cooker, TV, mesin cuci, dan AC. Sudah dimiliki sejak awal.</string>
     <string name="barang_obeng_presisi_nama">Obeng Presisi Set</string>
