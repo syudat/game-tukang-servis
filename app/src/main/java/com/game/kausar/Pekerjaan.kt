@@ -79,8 +79,8 @@ class Pekerjaan(
 object GeneratorPekerjaan {
     const val UPAH_DARURAT = 12000
 
-    /** Level 1 berisi 3 pekerjaan, Level 2 berisi 6, Level 3 berisi 9, Level 4 ke atas berisi 10 pekerjaan. Dibatasi 10 supaya level tinggi tetap bisa diselesaikan (tanpa batas, level 200 butuh 600 pekerjaan). */
-    fun jumlah(level: Int): Int = minOf(3 * level, 10)
+    /** Level 1 berisi 3 pekerjaan, Level 2 berisi 6, dst. Level 200 berisi 600 pekerjaan. */
+    fun jumlah(level: Int): Int = 3 * level
 
     private fun bulat500(x: Double): Int = (Math.round(x / 500.0) * 500L).toInt()
 
